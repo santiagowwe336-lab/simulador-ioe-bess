@@ -1,0 +1,114 @@
+{
+  "generated_at_utc": "2026-08-23T22:36:06.175574+00:00",
+  "python": "3.14.4 (main, Apr 14 2026, 14:30:57) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.5.2",
+  "pandas": "3.0.5",
+  "matplotlib": "3.11.1",
+  "elapsed_seconds": 7.96849400002975,
+  "config": {
+    "start": "2026-03-02 06:00:00",
+    "days": 7,
+    "step_hours": 0.25,
+    "replications": 30,
+    "seed": 20260811,
+    "base_devices": 250,
+    "demand_limit_kw": 135.0,
+    "grid_charge_limit_kw": 110.0,
+    "normal_reserve_soc": 0.3,
+    "emergency_reserve_soc": 0.4,
+    "target_soc": 0.85
+  },
+  "battery": {
+    "capacity_kwh": 240.0,
+    "soc_min": 0.2,
+    "soc_max": 0.9,
+    "max_charge_kw": 90.0,
+    "max_discharge_kw": 90.0,
+    "charge_efficiency": 0.95,
+    "discharge_efficiency": 0.95,
+    "soh": 0.95
+  },
+  "scenarios": {
+    "C01": {
+      "code": "C01",
+      "name": "Operação sem BESS",
+      "tariff_mode": "constant",
+      "pv_enabled": false,
+      "initial_soc": 0.6,
+      "devices": 250,
+      "peak_event": false,
+      "outage_event": false
+    },
+    "C02": {
+      "code": "C02",
+      "name": "BESS com controle por horário fixo",
+      "tariff_mode": "constant",
+      "pv_enabled": false,
+      "initial_soc": 0.6,
+      "devices": 250,
+      "peak_event": false,
+      "outage_event": false
+    },
+    "C03": {
+      "code": "C03",
+      "name": "Tarifa variável com horário de ponta",
+      "tariff_mode": "dynamic",
+      "pv_enabled": false,
+      "initial_soc": 0.6,
+      "devices": 250,
+      "peak_event": false,
+      "outage_event": false
+    },
+    "C04": {
+      "code": "C04",
+      "name": "Pico extraordinário de demanda",
+      "tariff_mode": "dynamic",
+      "pv_enabled": false,
+      "initial_soc": 0.6,
+      "devices": 250,
+      "peak_event": true,
+      "outage_event": false
+    },
+    "C05": {
+      "code": "C05",
+      "name": "Falha temporária da rede",
+      "tariff_mode": "dynamic",
+      "pv_enabled": false,
+      "initial_soc": 0.6,
+      "devices": 250,
+      "peak_event": false,
+      "outage_event": true
+    },
+    "C06": {
+      "code": "C06",
+      "name": "Geração fotovoltaica",
+      "tariff_mode": "dynamic",
+      "pv_enabled": true,
+      "initial_soc": 0.6,
+      "devices": 250,
+      "peak_event": false,
+      "outage_event": false
+    },
+    "C07": {
+      "code": "C07",
+      "name": "Bateria com baixo SoC",
+      "tariff_mode": "dynamic",
+      "pv_enabled": false,
+      "initial_soc": 0.22,
+      "devices": 250,
+      "peak_event": false,
+      "outage_event": false
+    },
+    "C08": {
+      "code": "C08",
+      "name": "Expansão da infraestrutura IoE",
+      "tariff_mode": "dynamic",
+      "pv_enabled": false,
+      "initial_soc": 0.6,
+      "devices": 2500,
+      "peak_event": false,
+      "outage_event": false
+    }
+  }
+}

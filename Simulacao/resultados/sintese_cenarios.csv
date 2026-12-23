@@ -1,0 +1,9 @@
+scenario,scenario_name,metric,label,baseline_strategy,evaluated_strategy,baseline_mean,evaluated_mean,effect_value,effect_unit
+C01,Operação sem BESS,energy_cost_brl,C01 — custo semanal sem BESS (linha de base),sem_bess,,8465.293915,,0.000000,linha_de_base
+C02,BESS com controle por horário fixo,energy_cost_brl,"C02 — custo semanal, tarifa constante (base: sem BESS)",sem_bess,referencia,8465.293915,8574.081415,-1.285100,%
+C03,Tarifa variável com horário de ponta,peak_period_grid_kwh,C03 — energia importada na ponta (base: referência),referencia,proposta,1628.757708,1477.040590,9.314898,%
+C04,Pico extraordinário de demanda,peak_grid_kw,C04 — pico de importação (base: referência),referencia,proposta,188.565619,135.000000,28.406885,%
+C05,Falha temporária da rede,unserved_critical_kwh,C05 — energia crítica não atendida (base: referência),referencia,proposta,87.229129,2.822075,96.764756,%
+C06,Geração fotovoltaica,energy_cost_brl,C06 — custo semanal com geração FV (base: referência),referencia,proposta,5461.098667,5255.052593,3.772978,%
+C07,Bateria com baixo SoC,soc_min_incl_initial_pct,"C07 — SoC mínimo no horizonte, incluindo t0 (base: referência)",referencia,proposta,20.000000,22.000000,2.000000,p.p.
+C08,Expansão da infraestrutura IoE,p95_latency_ms,C08 — latência p95 com 2.500 dispositivos (modelo paramétrico; base: referência),referencia,proposta,423.006227,133.565222,68.424762,%

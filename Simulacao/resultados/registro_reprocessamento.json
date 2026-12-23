@@ -1,0 +1,35 @@
+{
+  "generated_at_utc": "2026-11-16T22:58:11.153357+00:00",
+  "modo": "reprocessamento dos resultados gravados (sem nova simulação)",
+  "python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "matplotlib": "3.11.2",
+  "fonte_dos_dados": "simulacao_ioe.sqlite: serie_base, resultados_intervalos, metricas_replicacoes, escalabilidade",
+  "metricas_derivadas": [
+    "soc_min_incl_initial_pct = min(SoC inicial do cenário, soc_min_pct)"
+  ],
+  "tabelas_recalculadas": [
+    "metricas_replicacoes (inclusão de métricas derivadas)",
+    "metricas_resumo",
+    "comparacoes_pareadas",
+    "sintese_cenarios"
+  ],
+  "figuras_geradas": [
+    "perfil_sintetico_entrada.png",
+    "resultado_c03_tarifa.png",
+    "resultado_c04_pico.png",
+    "resultado_c05_falha_rede.png",
+    "resultado_c06_fotovoltaica.png",
+    "resultado_c07_soc.png",
+    "resultado_sintese_beneficios.png",
+    "resultado_c08_escalabilidade.png"
+  ],
+  "preservados": [
+    "dados/base_sintetica.csv",
+    "resultados/resultados_intervalos.csv",
+    "resultados/escalabilidade.csv",
+    "resultados/metadados_execucao.json"
+  ]
+}
